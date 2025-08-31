@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aditya Aher — Student Portfolio</title>
+  <meta name="description" content="12th grade student (CBSE) from Pune, Maharashtra — interests in Astrophysics & Computer Science. Projects, bio, and contact." />
+  <meta name="color-scheme" content="light dark">
+  <style>
+    :root{
+      --bg:#0b1220; --panel:#121a2b; --soft:#1a2440; --text:#e8eefc; --muted:#9fb3d1; --acc:#6aa7ff; --chip:#223155;
+      --shadow: 0 8px 30px rgba(0,0,0,.35);
+      --radius: 18px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif; background:var(--bg); color:var(--text);}
+    a{color:var(--acc); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1080px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;backdrop-filter:saturate(180%) blur(10px); background:linear-gradient( to bottom, rgba(11,18,32,.9), rgba(11,18,32,.65)); z-index:10}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 24px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#5aa2ff,#9c7bff); display:inline-grid; place-items:center; color:white; font-weight:700}
+    ul.menu{list-style:none;display:flex;gap:18px;margin:0;padding:0}
+    ul.menu a{padding:8px 12px;border-radius:12px;background:transparent}
+    ul.menu a:hover{background:var(--soft)}
+
+    .hero{display:grid; grid-template-columns:1.2fr .8fr; gap:24px; align-items:center; padding:40px 24px}
+    .card{background:var(--panel); border:1px solid #1f2a44; border-radius:var(--radius); box-shadow:var(--shadow)}
+    .p24{padding:24px}
+    h1{margin:0 0 12px; font-size:40px; line-height:1.1}
+    .subtitle{color:var(--muted); font-size:18px}
+    .chips{display:flex; flex-wrap:wrap; gap:10px; margin-top:16px}
+    .chip{background:var(--chip); color:var(--text); padding:6px 12px; border-radius:999px; font-size:13px; border:1px solid #25345c}
+    .cta{display:flex; gap:12px; margin-top:22px}
+    .btn{display:inline-flex; align-items:center; gap:8px; padding:10px 14px; border-radius:12px; background:var(--acc); color:#071022; font-weight:600; border:0}
+    .btn.alt{background:transparent; color:var(--text); border:1px solid #304166}
+    .btn:hover{filter:brightness(1.08); cursor:pointer}
+
+    .panel{background:var(--panel); border:1px solid #1f2a44; border-radius:var(--radius); box-shadow:var(--shadow); padding:24px}
+    section{margin:32px 0}
+    h2{margin:0 0 12px; font-size:26px}
+    .grid{display:grid; grid-template-columns:repeat(12,1fr); gap:18px}
+    .col-6{grid-column:span 6}
+    .col-4{grid-column:span 4}
+    .col-12{grid-column:span 12}
+
+    .timeline{display:grid; gap:12px}
+    .row{display:flex; align-items:flex-start; gap:12px}
+    .dot{width:12px;height:12px;border-radius:50%; background:linear-gradient(135deg,#6aa7ff,#9c7bff); margin-top:9px}
+    .row .fill{flex:1}
+    .muted{color:var(--muted)}
+
+    .projects{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px}
+    .project{background:var(--panel); border:1px solid #1f2a44; border-radius:16px; padding:18px; display:flex; flex-direction:column; gap:10px}
+    .project h3{margin:0;font-size:18px}
+    .project .tags{display:flex; flex-wrap:wrap; gap:8px}
+    .project .tags .chip{font-size:12px; padding:4px 10px}
+    .project p{margin:0;color:var(--muted)}
+
+    .footer{margin-top:40px; padding:24px; text-align:center; color:var(--muted)}
+
+    @media (max-width: 860px){
+      .hero{grid-template-columns:1fr}
+      .col-6{grid-column:span 12}
+      .col-4{grid-column:span 12}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <div class="brand">
+        <div class="avatar">AA</div>
+        <div>
+          <div style="font-weight:700">Aditya Aher</div>
+          <div class="muted" style="font-size:13px">12th (CBSE), Pune • Astrophysics & CS</div>
+        </div>
+      </div>
+      <ul class="menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="card p24">
+        <h1>Hi, I’m Aditya — aspiring engineer exploring the cosmos ✨</h1>
+        <div class="subtitle">I’m a Class 12 (CBSE) student from Pune, Maharashtra with a passion for <strong>Astrophysics</strong> and <strong>Computer Science</strong>. I love building small apps, running physics simulations, and learning how data helps us understand the universe.</div>
+        <div class="chips">
+          <span class="chip">Python</span>
+          <span class="chip">C++</span>
+          <span class="chip">HTML/CSS</span>
+          <span class="chip">Physics Simulations</span>
+          <span class="chip">Astronomy</span>
+        </div>
+        <div class="cta">
+          <a class="btn" href="#projects">See my projects</a>
+          <a class="btn alt" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="panel">
+        <h2 style="margin-bottom:8px">Quick Facts</h2>
+        <ul style="margin:0;padding-left:18px;line-height:1.9">
+          <li>Location: Pune, Maharashtra, India 🇮🇳</li>
+          <li>Board: CBSE • Class 12 (PCM)</li>
+          <li>Interests: Computational Astrophysics, Algorithms, Robotics</li>
+          <li>Currently learning: NumPy, Matplotlib, Basic Web Dev</li>
+          <li>Goals: B.E./B.Tech in CS/Physics, research in space-tech</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ABOUT / EDUCATION -->
+    <section id="about" class="grid">
+      <div class="col-6 panel">
+        <h2>About Me</h2>
+        <p class="muted">I enjoy translating ideas into small, working projects — from coding physics simulations to building simple web tools. When I’m not studying, I explore astronomy articles, do math puzzles, and tinker with electronics kits.</p>
+        <p class="muted">I’m looking for mentorship, internships, and communities where I can learn by doing.</p>
+      </div>
+      <div id="education" class="col-6 panel">
+        <h2>Education</h2>
+        <div class="timeline">
+          <div class="row">
+            <div class="dot"></div>
+            <div class="fill">
+              <div><strong>Class 12 (CBSE) — PCM</strong></div>
+              <div class="muted">2025 • Pune, Maharashtra • Focus: Physics, Math, CS</div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="dot"></div>
+            <div class="fill">
+              <div><strong>Class 11 (CBSE)</strong></div>
+              <div class="muted">2024 • Projects: basic Python, web, physics lab extensions</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2 style="margin-bottom:8px">Projects</h2>
+      <p class="muted" style="margin-top:0">A few beginner‑friendly projects that mix physics, astronomy, and code. Replace links as you build them!</p>
+      <div class="projects">
+        <article class="project">
+          <h3>N‑Body Gravity Simulator (2D)</h3>
+          <p>Numerically simulate gravitational motion of 2–5 bodies in 2D using Python (Euler / Verlet). Visualize orbits and energy.</p>
+          <div class="tags"><span class="chip">Python</span><span class="chip">NumPy</span><span class="chip">Matplotlib</span></div>
+          <div style="display:flex;gap:10px; margin-top:6px">
+            <a href="#" title="GitHub link">GitHub →</a>
+            <a href="#" title="Live demo">Demo →</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>ISS Overhead Notifier</h3>
+          <p>Simple web app that shows when the ISS will pass over Pune. Uses public pass‑time data; adds email/desktop alerts.</p>
+          <div class="tags"><span class="chip">HTML</span><span class="chip">JS</span><span class="chip">APIs</span></div>
+          <div style="display:flex;gap:10px; margin-top:6px">
+            <a href="#">GitHub →</a>
+            <a href="#">Live demo →</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>Star‑Tracker (Toy)</h3>
+          <p>Identify a few bright constellations from a night‑sky image; overlay lines and names. Start rule‑based; later explore ML.</p>
+          <div class="tags"><span class="chip">Python</span><span class="chip">OpenCV</span></div>
+          <div style="display:flex;gap:10px; margin-top:6px">
+            <a href="#">GitHub →</a>
+            <a href="#">Live demo →</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>Personal Portfolio Website</h3>
+          <p>This site: responsive, accessible, one‑page portfolio with projects, education, and contact.</p>
+          <div class="tags"><span class="chip">HTML</span><span class="chip">CSS</span></div>
+          <div style="display:flex;gap:10px; margin-top:6px">
+            <a href="#">GitHub →</a>
+            <a href="#">Live demo →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="panel">
+      <h2>Contact</h2>
+      <p class="muted">I’m happy to connect for learning, mentorship, or project ideas.</p>
+      <ul style="margin:0;padding-left:18px;line-height:1.9">
+        <li>Email: <a href="mailto:adityaraher@gmail.com">adityaraher@gmail.com</a></li>
+        <li>GitHub: <a href="https://github.com/adityaraher">github.com/adityaraher</a></li>
+        <li>LinkedIn: <a href="https://linkedin.com/in/adityaraher">linkedin.com/in/adityaraher</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Site Credits & Notes</h2>
+      <p class="muted">Built with semantic HTML and custom CSS (no frameworks). Optimized for quick edits. Replace names, links, and project details as you go.</p>
+      <details>
+        <summary>How to customize quickly</summary>
+        <ul style="margin:10px 0 0; padding-left:18px; line-height:1.9">
+          <li>Edit the header name, Quick Facts, and About text.</li>
+          <li>Swap project descriptions and point buttons to your GitHub repos.</li>
+          <li>Change the color theme by adjusting <code>:root</code> variables in the &lt;style&gt;.</li>
+          <li>Replace the “NA” avatar with your photo by using an &lt;img&gt; and class <code>avatar</code>.</li>
+        </ul>
+      </details>
+    </section>
+
+    <footer class="footer">© <span id="year"></span> Aditya Aher • Made in Pune</footer>
+  </main>
+
+  <script>
+    // Set year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
